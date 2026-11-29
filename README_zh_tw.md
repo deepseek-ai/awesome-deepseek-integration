@@ -992,6 +992,11 @@
         <td> <a href="https://docs.aimlapi.com/api-references/text-models-llm?utm_source=awesome-deepseek-integrations&utm_medium=github&utm_campaign=integration"> AI/ML API </a> </td>
         <td> AI/ML API 讓使用者只需透過一個 API，就能以企業級的方式存取 200 種以上的模型。 這包括 Deepseek R1 和 V3，以及封閉和開源模型。 所有服務的正常運行時間均為 99%，並提供 24/7 全天候的人力支援。</td>
     </tr>
+    <tr>
+        <td> <img src="https://deepclub.net/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://deepclub.net/pricing/deepseek-v4.1-flash"> DeepClub </a> </td>
+        <td> 多協議 AI API 閘道，提供 OpenAI 與 Anthropic 相容介面存取 DeepSeek V4.1 Flash 及其他 36+ 模型，支援快取讀取透傳、全站零資料留存（ZDR）與按量計費。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目錄">^ 返回目錄 ^</a></p>

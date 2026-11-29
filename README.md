@@ -1148,6 +1148,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://docs.aimlapi.com/api-references/text-models-llm?utm_source=awesome-deepseek-integrations&utm_medium=github&utm_campaign=integration"> AI/ML API </a> </td>
         <td> AI/ML API gives users enterprise-grade access to 200+ models with just one API. This includes Deepseek R1 and V3, alongside closed and open-source models. All at 99% uptime and with 24/7 human support.</td>
     </tr>
+    <tr>
+        <td> <img src="https://deepclub.net/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://deepclub.net/en/pricing/deepseek-v4.1-flash"> DeepClub </a> </td>
+        <td> Multi-protocol AI API gateway providing OpenAI- and Anthropic-compatible access to DeepSeek V4.1 Flash alongside 36+ other models, with prompt cache passthrough, site-wide zero data retention, and pay-as-you-go billing. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
