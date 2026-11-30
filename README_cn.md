@@ -1005,6 +1005,11 @@
         <td> <a href="https://github.com/sally-suite/open-office-copilot">Open Office Copilot</a> </td>
         <td> Open Office Copilot 是一个开源的 Office 助手，支持 Microsoft Office 和 Google Workspace，基于 AI-Agent。它可以帮助你在 Word 中写作、在 PowerPoint 中生成幻灯片、在 Excel 中分析数据、在 Outlook 里帮你生成邮件等，现在已经集成了 DeepSeek。</td>
     </tr>
+    <tr>
+        <td></td>
+        <td> <a href="https://github.com/uniteonline/modelseed-bench"> modelseed-bench </a> </td>
+        <td> 零依赖 MIT 协议 Node.js CLI（<code>npx modelseed-bench</code>），内置 <code>--preset deepseek</code> 与 <code>--audit-cache</code>，用于测量任意 OpenAI/Anthropic 兼容端点的流式 TTFT、吞吐率、严格 JSON 通过率与 DeepSeek <code>prompt_cache_hit_tokens</code> 缓存命中率。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>
