@@ -901,6 +901,11 @@
         <td> <a href="docs/wusigram/README_cn.md"> 无思微程序 </a> </td>
         <td> 移动端AI编程和运行工具，DeepSeek编程搭档 </td>
     </tr>
+    <tr>
+        <td> <img src="https://avatars.githubusercontent.com/u/280842444?s=200&v=4" alt="San 图标" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/genai-io/san"> San </a> </td>
+        <td>内置 DeepSeek API 支持的开源终端 Agent 运行时。</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>
