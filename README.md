@@ -1236,6 +1236,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> Open-source platform for LLM observability, evaluations, and prompt optimization for DeepSeek applications. </td>
     </tr>
     <tr>
+        <td> <img src="https://avatars.githubusercontent.com/u/217505287?s=200&v=4" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/traceroot-ai/traceroot"> traceroot </a> </td>
+        <td> Open-source platform for AI agent observability. It traces DeepSeek calls with cost tracking, flags failing traces with LLM-based detectors, and its built-in agent can run on DeepSeek models to find the root cause in your code. </td>
+    </tr>
+    <tr>
         <td> CR </td>
         <td> <a href="https://github.com/hustcer/deepseek-review"> deepseek-review </a> </td>
         <td> 🚀 Sharpen Your Code, Ship with Confidence – Elevate Your Workflow with Deepseek Code Review 🚀 </td>
