@@ -471,6 +471,11 @@
         <td> <a href="https://www.aispire.info">AIspire</a> </td>
         <td> AIspire是一个辅助AI学术写作的全能助手，从学术问题解答、学术灵感发现、文献管理、辅助阅读到全自动化AI辅助写作，让你的科研更精准、更高效。 </td>
     </tr>
+    <tr>
+        <td> <img src="docs/knovum/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/madebyzan/knovum">Knovum</a> </td>
+        <td> <a href="https://github.com/madebyzan/knovum">Knovum</a> 是一个以本地数据为核心的 AI 知识工作空间，把散落的笔记、网页、文档和录音连成知识，由 DeepSeek（对话与视觉）生成回答，每条引用都能跳回来源的具体页码、段落或时间点。</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>
