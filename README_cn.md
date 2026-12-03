@@ -474,7 +474,7 @@
     <tr>
         <td> <img src="docs/knovum/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/madebyzan/knovum">Knovum</a> </td>
-        <td> <a href="https://github.com/madebyzan/knovum">Knovum</a> 是基于 Tauri 2 + Rust + Vue 3 构建的 100% MIT 开源、本地优先无限 2D 画布 AI 知识库，原生集成 DeepSeek（对话与视觉）及多种云端/本地模型，结合 SQLite + 内嵌 LanceDB 向量检索、JSON Canvas 互通、可溯源引用以及端侧语音与图像工具。 </td>
+        <td> <a href="https://github.com/madebyzan/knovum">Knovum</a> 是一个本地优先的桌面研究与学习工作区，把笔记、PDF、网页和录音集中到同一处，由 DeepSeek（对话与视觉）生成回答，每条引用都能跳回来源的具体页码、段落或时间点。</td>
     </tr>
 </table>
 
