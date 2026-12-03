@@ -560,7 +560,7 @@ With these functionalities, the AI assistant can summarize key points within an 
     <tr>
         <td> <img src="docs/knovum/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/madebyzan/knovum">Knovum</a> </td>
-        <td> <a href="https://github.com/madebyzan/knovum">Knovum</a> is a local-first desktop workspace for research and learning. Notes, PDFs, webpages and recordings live in one place, and DeepSeek (chat and vision) writes the answers, citing the exact page, paragraph or timestamp of the source they came from.</td>
+        <td> <a href="https://github.com/madebyzan/knovum">Knovum</a> is a local-first AI knowledge workspace. Notes, PDFs, webpages and recordings live in one place, and DeepSeek (chat and vision) writes the answers, citing the exact page, paragraph or timestamp of the source they came from.</td>
     </tr>
 </table>
 

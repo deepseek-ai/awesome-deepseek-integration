@@ -474,7 +474,7 @@
     <tr>
         <td> <img src="docs/knovum/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/madebyzan/knovum">Knovum</a> </td>
-        <td> <a href="https://github.com/madebyzan/knovum">Knovum</a> 是一个本地优先的桌面研究与学习工作区，把笔记、PDF、网页和录音集中到同一处，由 DeepSeek（对话与视觉）生成回答，每条引用都能跳回来源的具体页码、段落或时间点。</td>
+        <td> <a href="https://github.com/madebyzan/knovum">Knovum</a> 是一个以本地数据为核心的 AI 知识工作空间，把散落的笔记、网页、文档和录音连成知识，由 DeepSeek（对话与视觉）生成回答，每条引用都能跳回来源的具体页码、段落或时间点。</td>
     </tr>
 </table>
 
