@@ -1005,6 +1005,11 @@
         <td> <a href="https://github.com/sally-suite/open-office-copilot">Open Office Copilot</a> </td>
         <td> Open Office Copilot 是一个开源的 Office 助手，支持 Microsoft Office 和 Google Workspace，基于 AI-Agent。它可以帮助你在 Word 中写作、在 PowerPoint 中生成幻灯片、在 Excel 中分析数据、在 Outlook 里帮你生成邮件等，现在已经集成了 DeepSeek。</td>
     </tr>
+    <tr>
+        <td></td>
+        <td> <a href="https://github.com/Cliping2077/somnia">Somnia</a> </td>
+        <td> 面向 AI 智能体的开源记忆组件，提供由社区维护的 DeepSeek Harness 插件。它会在空闲时整理选定的对话片段，保留记忆的原文出处，并支持通过快照恢复。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>
