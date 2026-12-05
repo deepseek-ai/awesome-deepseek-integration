@@ -26,7 +26,7 @@ const deepseek = new ChatDeepSeek({
 ‍
 ## STEP 3
 
-Intialize the Solana Agent Kit with DeepSeek
+Initialize the Solana Agent Kit with DeepSeek
 
 ```typescript
 const solanaAgent = new SolanaAgentKit(
