@@ -580,6 +580,11 @@ With these functionalities, the AI assistant can summarize key points within an 
         <td> Model Context Protocol server for DeepSeek's advanced language models.</td>
     </tr>
     <tr>
+        <td> <img src="https://avatars.githubusercontent.com/u/170372729?v=4" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/theluckystrike/openrouter-llm-pricing-mcp">OpenRouter LLM Pricing MCP</a> </td>
+        <td> Zero-key Model Context Protocol server for querying live DeepSeek and OpenRouter model pricing, context windows, and free endpoints.</td>
+    </tr>
+    <tr>
         <td> <img src="https://raw.githubusercontent.com/superagentxai/superagentX/refs/heads/master/docs/logo/icononly_transparent_nobuffer.png" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/deepseek-ai/awesome-deepseek-integration/blob/main/docs/superagentx/README.md">SuperAgentX</a> </td>
         <td>SuperAgentX: A Lightweight Open Source AI Framework Built for Autonomous Multi-Agent Applications with Artificial General Intelligence (AGI) Capabilities.</td>
