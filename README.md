@@ -895,6 +895,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td>Immersive bilingual translation, video bilingual subtitles, sentence/word selection translation extension</td>
     </tr>
     <tr>
+        <td> <img src="https://neocortexai.in/images/extensions/deepseek-to-pdf-icon.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://neocortexai.in/deepseek-to-pdf"> DeepSeek to PDF </a> </td>
+        <td>Export DeepSeek chats to PDF, Markdown, or JSON with full code & math formatting.</td>
+    </tr>
+    <tr>
         <td> <img src="https://ziziyi.com/svg/anything_copilot.svg" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/baotlake/anything-copilot"> Anything Copilot </a> </td>
         <td> Anything Copilot is a browser extension that enables seamless access to mainstream AI tools directly from your sidebar. </td>
