@@ -44,6 +44,7 @@ English / [简体中文](https://github.com/deepseek-ai/awesome-deepseek-integra
 
 ###  <span id="applications">Applications</span>
 
+- [AetherComputee](https://aethercomputee.com) - Free OpenAI & Anthropic-compatible AI API gateway (`https://api.aethercomputee.com/v1`) offering 5M free tokens/day (50M/month, no credit card) across `deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, and `claude-fable-5.2` (20 req/day).
 <table>
     <tr>
         <td><img src="docs/ETOS-LLM-Studio/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
