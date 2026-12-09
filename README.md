@@ -1102,6 +1102,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="docs/wusigram/README.md"> 无思微程序 </a> </td>
         <td>A mobile AI code writing and running tool. DeepSeek Programming Companion</td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/kantorarthur/AGENTCode-IDE/main/app/src-tauri/icons/128x128.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://agentcode.win"> AGENTCode IDE </a> </td>
+        <td>Open-source desktop IDE that runs coding agents on DeepSeek with your own API key, or on local models through Ollama or LM Studio, each agent in its own git worktree</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
