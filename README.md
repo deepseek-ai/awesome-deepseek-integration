@@ -1236,6 +1236,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> Open-source platform for LLM observability, evaluations, and prompt optimization for DeepSeek applications. </td>
     </tr>
     <tr>
+        <td> <img src="https://cetra.sh/favicon.svg" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://cetra.sh/docs/integrations/deepseek/"> cetra </a> </td>
+        <td> Open-source LLM observability and evaluation platform for DeepSeek applications. Runs as one binary and ingests OpenTelemetry traces over OTLP. </td>
+    </tr>
+    <tr>
         <td> CR </td>
         <td> <a href="https://github.com/hustcer/deepseek-review"> deepseek-review </a> </td>
         <td> 🚀 Sharpen Your Code, Ship with Confidence – Elevate Your Workflow with Deepseek Code Review 🚀 </td>
