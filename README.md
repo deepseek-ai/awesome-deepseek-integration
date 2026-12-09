@@ -557,6 +557,11 @@ With these functionalities, the AI assistant can summarize key points within an 
         <td> <a href="https://github.com/songquanpeng/one-api">One API</a> </td>
         <td> One API is a LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.</td>
     </tr>
+    <tr>
+        <td width=80> <img src="docs/podlocal/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/JinghaoZhao/podlocal">PodLocal</a> </td>
+        <td> <a href="https://github.com/JinghaoZhao/podlocal">PodLocal</a> is an open-source, AI-native local podcast client and self-hosted alternative to Podwise/Snipd (MIT). It combines fast local transcription (Apple Silicon MLX / cross-platform faster-whisper + Docker) with built-in DeepSeek API integration (1-click preset in Settings) to synthesize structured notes, 9-language bilingual transcripts, 2-level mindmaps, and cross-episode timestamp-cited Q&A, exporting to Obsidian, Notion, Readwise, Logseq, Tana, Anki, and SRT/VTT. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>

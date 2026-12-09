@@ -432,6 +432,11 @@ Integra la API de DeepSeek en softwares populares. Accede a la [Plataforma Abier
         <td> <a href="https://turtlenoir.com/"> Turtle Noir </a> </td>
         <td> <a href="https://turtlenoir.com/"> Turtle Noir </a> Un juego de enigmas de pensamiento lateral tipo "Sopa de Tortuga" con un anfitrión de IA basado en DeepSeek, disponible para uno o varios jugadores. La IA modera la partida e interactúa con humor, guiando la deducción mediante respuestas de "Sí / No / Irrelevante". Ofrece una experiencia inmersiva con una fuerte atmósfera narrativa, gestión del ritmo y un sistema de pistas para evitar bloqueos. Integra búsqueda vectorial y DeepSeek para evitar la repetición de acertijos e incluye moderación de contenido. Ideal para entrenar la creatividad y como entretenimiento social en línea. </td>
     </tr>
+    <tr>
+        <td width=80> <img src="docs/podlocal/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/JinghaoZhao/podlocal">PodLocal</a> </td>
+        <td> <a href="https://github.com/JinghaoZhao/podlocal">PodLocal</a> es un cliente de podcasts local de código abierto (MIT) nativo de IA y alternativa autoalojada a Podwise y Snipd. Combina transcripción local (Apple Silicon MLX / faster-whisper y Docker) con integración integrada de la API de DeepSeek para generar notas estructuradas, transcripciones bilingües en 9 idiomas, mapas mentales y preguntas con citas de tiempo, con exportación a Obsidian, Notion, Readwise, Logseq, Tana, Anki y SRT/VTT. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#tabla-de-contenidos">^ Volver al índice ^</a></p>
