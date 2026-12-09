@@ -471,6 +471,11 @@
         <td> <a href="https://www.aispire.info">AIspire</a> </td>
         <td> AIspire是一个辅助AI学术写作的全能助手，从学术问题解答、学术灵感发现、文献管理、辅助阅读到全自动化AI辅助写作，让你的科研更精准、更高效。 </td>
     </tr>
+    <tr>
+        <td width=80> <img src="docs/podlocal/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/JinghaoZhao/podlocal">PodLocal</a> </td>
+        <td> <a href="https://github.com/JinghaoZhao/podlocal">PodLocal</a> 是一款 MIT 开源的 AI 原生本地播客客户端（Podwise / Snipd 开源替代品）。支持 Apple Silicon MLX 与跨平台 faster-whisper / Docker 本地语音转写，内置 DeepSeek API 一键可视化预设，自动生成结构化笔记、9 语种双语对照、两层思维导图与跨集时间戳问答，并支持导出至 Obsidian、Notion、Readwise、Logseq、Tana、Anki 及 SRT/VTT 字幕。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>
