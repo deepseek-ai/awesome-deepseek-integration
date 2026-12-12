@@ -46,6 +46,11 @@
 ###  <span id="applications">應用</span>
 
 <table>
+    <tr>
+        <td><img src="docs/taskade/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
+        <td><a href="docs/taskade/README.md">Taskade</a></td>
+        <td>Taskade 是一個 AI 工作空間。Taskade Genesis 以一句提示詞生成可運行的應用，內建 AI 智慧代理與自動化。Business 及以上方案可在 Connections > AI Model Keys 中新增自己的 DeepSeek API Key，再於「Your keys」下選擇 DeepSeek 模型。該 Key 可用於自訂 AI 智慧代理、Taskade EVE 應用的建構與編輯，以及自動化中的 AI 步驟。</td>
+    </tr>
         <tr>
         <td><img src="docs/operit/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
         <td><a href="https://github.com/AAswordman/Operit">Operit AI</a></td>
