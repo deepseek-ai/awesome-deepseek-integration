@@ -41,6 +41,11 @@ DeepSeek API を人気のソフトウェアに統合します。API キーを取
 
 <table>
     <tr>
+        <td><img src="docs/taskade/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
+        <td><a href="docs/taskade/README.md">Taskade</a></td>
+        <td>Taskade は AI ワークスペースです。Taskade Genesis は 1 つのプロンプトから動くアプリを作成し、AI エージェントと自動化を備えています。Business プラン以上では、Connections > AI Model Keys で自分の DeepSeek API キーを追加し、「Your keys」から DeepSeek モデルを選べます。このキーはカスタム AI エージェント、Taskade EVE によるアプリの作成と編集、自動化の AI ステップで使われます。</td>
+    </tr>
+    <tr>
         <td><img src="docs/operit/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
         <td><a href="https://github.com/AAswordman/Operit">Operit AI</a></td>
         <td>Androidプラットフォーム向けのオープンソースシステム統合AIアシスタントで、ほぼ完全なmcp使用をサポートし、Androidシステムと高い互換性を持っています。このソフトウェアは高度なカスタマイズと低い学習障壁を特徴とし、ファイル操作、検索、自動クリック、フォーマット変換などの組み込みツールと統合DeepSeek APIウェブページを備えています。</td>

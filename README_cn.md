@@ -42,6 +42,11 @@
 
 <table>
     <tr>
+        <td><img src="docs/taskade/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
+        <td><a href="docs/taskade/README_cn.md">Taskade</a></td>
+        <td>Taskade 是一个 AI 工作空间。Taskade Genesis 用一句提示词生成可运行的应用，内置 AI 智能体和自动化。Business 及以上套餐可在 Connections > AI Model Keys 中添加自己的 DeepSeek API Key，再在“Your keys”下选择 DeepSeek 模型。该 Key 可用于自定义 AI 智能体、Taskade EVE 应用构建与编辑，以及自动化中的 AI 步骤。</td>
+    </tr>
+    <tr>
         <td><img src="docs/ETOS-LLM-Studio/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
         <td><a href="docs/ETOS-LLM-Studio/README.md">ETOS LLM Studio</a></td>
         <td>ETOS LLM Studio (ELS) 是一款专为 watchOS 与 iOS 深度定制的旗舰级 AI 客户端。它拥有“腕上智核”的独立交互体验、极简的律动美学设计以及全端联动的无缝体验。支持 DeepSeek 等多种模型，重塑你手腕上的 AI 交互维度。</td>

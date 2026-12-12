@@ -46,6 +46,11 @@ English / [简体中文](https://github.com/deepseek-ai/awesome-deepseek-integra
 
 <table>
     <tr>
+        <td><img src="docs/taskade/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
+        <td><a href="docs/taskade/README.md">Taskade</a></td>
+        <td>Taskade is an AI workspace. Taskade Genesis builds a live app from one prompt, with AI agents and automations. On the Business plan and up, add your own DeepSeek API key in Connections > AI Model Keys, then pick a DeepSeek model under "Your keys". The key runs custom AI agents, Taskade EVE app builds and edits, and automation AI steps.</td>
+    </tr>
+    <tr>
         <td><img src="docs/ETOS-LLM-Studio/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
         <td><a href="docs/ETOS-LLM-Studio/README.md">ETOS LLM Studio</a></td>
         <td>ETOS LLM Studio (ELS) is a flagship AI client explicitly tailored for watchOS and iOS. It features a watch-first design, aesthetic UI, seamless sync between devices, and deep system integration. Supports multiple models including DeepSeek, redefining AI interaction on your wrist.</td>

@@ -46,6 +46,11 @@ Integra la API de DeepSeek en softwares populares. Accede a la [Plataforma Abier
 
 <table>
     <tr>
+        <td><img src="docs/taskade/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
+        <td><a href="docs/taskade/README.md">Taskade</a></td>
+        <td>Taskade es un espacio de trabajo con IA. Taskade Genesis crea una app funcional a partir de un solo prompt, con agentes de IA y automatizaciones. En el plan Business y superiores, agrega tu propia clave de API de DeepSeek en Connections > AI Model Keys y elige un modelo de DeepSeek en "Your keys". La clave ejecuta agentes de IA personalizados, la creación y edición de apps con Taskade EVE y los pasos de IA de las automatizaciones.</td>
+    </tr>
+    <tr>
         <td><img src="docs/operit/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
         <td><a href="https://github.com/AAswordman/Operit">Operit AI</a></td>
         <td>Un asistente de IA de integración de sistema de código abierto para la plataforma Android, que admite el uso casi completo de mcp y es altamente compatible con el sistema Android. El software ofrece alta personalización y bajo umbral de aprendizaje, con herramientas incorporadas para operaciones de archivos, búsquedas, clics automáticos, conversión de formatos y una página web API de DeepSeek integrada.</td>
