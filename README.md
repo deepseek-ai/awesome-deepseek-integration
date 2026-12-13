@@ -1148,6 +1148,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://docs.aimlapi.com/api-references/text-models-llm?utm_source=awesome-deepseek-integrations&utm_medium=github&utm_campaign=integration"> AI/ML API </a> </td>
         <td> AI/ML API gives users enterprise-grade access to 200+ models with just one API. This includes Deepseek R1 and V3, alongside closed and open-source models. All at 99% uptime and with 24/7 human support.</td>
     </tr>
+    <tr>
+        <td> <img src="./docs/martllm/martllm_logo.png"  alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://martllm.com/docs/quickstart"> MartLLM </a> </td>
+        <td> MartLLM (formerly UberLLM) is one OpenAI- and Anthropic-compatible API key for DeepSeek and other chat models, plus image, video and music models. Point an existing SDK at https://api.martllm.com/v1 (OpenAI-compatible) or https://api.martllm.com (Anthropic-compatible). Prepaid from $5; failed requests cost $0.</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
