@@ -1102,6 +1102,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="docs/wusigram/README.md"> 无思微程序 </a> </td>
         <td>A mobile AI code writing and running tool. DeepSeek Programming Companion</td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/Buddy-Further/hachimia/main/android/res/mipmap-xxxhdpi/ic_launcher.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/Buddy-Further/hachimia"> hachimia </a> </td>
+        <td>Open-source pure-native Android AI coding workstation supporting DeepSeek via a RAM-only loopback OpenAI bridge alongside ~250 no-root Termux Linux tools</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>

@@ -901,6 +901,11 @@
         <td> <a href="docs/wusigram/README_cn.md"> 无思微程序 </a> </td>
         <td> 移动端AI编程和运行工具，DeepSeek编程搭档 </td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/Buddy-Further/hachimia/main/android/res/mipmap-xxxhdpi/ic_launcher.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/Buddy-Further/hachimia/blob/main/README.zh-CN.md"> hachimia </a> </td>
+        <td> 开源免 Root 纯原生安卓本地 AI 编程工作站，内置内存态本地 OpenAI 兼容桥直连 DeepSeek 与约 250 个原生 Linux 工具链 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>
