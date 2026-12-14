@@ -952,6 +952,11 @@ Integra la API de DeepSeek en softwares populares. Accede a la [Plataforma Abier
         <td> <a href="https://www.godtierprompts.com">God Tier Prompts</a></td>
         <td> <a href="https://www.godtierprompts.com">God Tier Prompts</a> es una clasificación impulsada por la comunidad donde los mejores prompts llegan a lo más alto.</td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/Dogwind221/dwguard-dsh-hmos/main/assets/icon.webp" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/Dogwind221/dwguard-dsh-hmos"> DwGuard for HarmonyOS </a> </td>
+        <td> Un plugin de DeepSeek Harness (DSH) para la entrega de aplicaciones HarmonyOS: fija criterios de aceptación en cuatro dimensiones (función / estética / rendimiento / accesibilidad), realiza una revisión previa adversarial, entrega el trabajo a DevEco Code en modo Goal y después audita la entrega con evidencia recopilada de forma independiente (capturas de pantalla, árbol de diseño de UI, registros, mediciones), generando órdenes de retrabajo y registrando lecciones reutilizables. 17 herramientas, 4 skills, MIT. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#tabla-de-contenidos">^ Volver al índice ^</a></p>
