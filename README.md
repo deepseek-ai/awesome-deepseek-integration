@@ -1310,6 +1310,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://github.com/informatico-madrid/blackwell-linux-infra-optimizer"> Blackwell Linux Infra Optimizer </a> </td>
         <td> Optimized vLLM stack for NVIDIA Blackwell (SM_120) and Linux Kernel 6.14. Achieving 59.0 t/s on DeepSeek-R1-32B using native FlashInfer backend. </td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/xns-cloud/xns-agent-plugin/main/assets/logo-400.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/xns-cloud/xns-agent-plugin"> XNS Cloud Storage </a> </td>
+        <td> Skills and an MCP server that let AI coding agents running DeepSeek models, such as Cline, set up and use XNS S3-compatible cloud object storage: they start the XNS Relayer gateway in Docker and move data with the xns command line, the AWS CLI, rclone and boto3. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
