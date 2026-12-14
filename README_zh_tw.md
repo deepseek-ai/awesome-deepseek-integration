@@ -1124,6 +1124,11 @@
         <td> <a href="https://www.godtierprompts.com">God Tier Prompts</a></td>
         <td> <a href="https://www.godtierprompts.com">God Tier Prompts</a> 是一個由社群驅動的排行榜，讓最優秀的提示詞脫穎而出。</td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/Dogwind221/dwguard-dsh-hmos/main/assets/icon.webp" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/Dogwind221/dwguard-dsh-hmos"> DwGuard for HarmonyOS </a> </td>
+        <td> DeepSeek Harness（DSH）的鴻蒙應用程式交付編排與外部稽核外掛：凍結功能 / 美感 / 效能 / 無障礙四維驗收準則，派發前完成對抗式預審，以 Goal 模式交給 DevEco Code 執行，再用獨立取證（截圖 / 版面樹 / 日誌 / 量測值）稽核交付、產生返工單並沉澱經驗。17 個工具、4 個 skill，MIT。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目錄">^ 返回目錄 ^</a></p>

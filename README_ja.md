@@ -890,6 +890,11 @@ DeepSeek API を人気のソフトウェアに統合します。API キーを取
         <td> <a href="https://github.com/sally-suite/open-office-copilot">Open Office Copilot</a> </td>
         <td> Open Office Copilot は、Microsoft Office と Google Workspace をサポートするオープンソースの Office アシスタントで、AI-Agent をベースにしています。Word での執筆、PowerPoint でのスライド生成、Excel でのデータ分析、Outlook でのメール作成などを支援します。</td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/Dogwind221/dwguard-dsh-hmos/main/assets/icon.webp" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/Dogwind221/dwguard-dsh-hmos"> DwGuard for HarmonyOS </a> </td>
+        <td> DeepSeek Harness（DSH）向けの HarmonyOS アプリ配信オーケストレーションおよび外部監査プラグイン。機能 / 美学 / 性能 / アクセシビリティの 4 次元の受入基準を固定し、ディスパッチ前に敵対的レビューを実施、Goal モードで DevEco Code に実装を委ねた後、独自に収集した証拠（スクリーンショット / UI レイアウトツリー / ログ / 計測値）で納品を監査し、手戻り票を作成して知見を蓄積します。17 個のツール、4 つの skill、MIT。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目次">^ 目次に戻る ^</a></p>

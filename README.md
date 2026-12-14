@@ -1310,6 +1310,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://github.com/informatico-madrid/blackwell-linux-infra-optimizer"> Blackwell Linux Infra Optimizer </a> </td>
         <td> Optimized vLLM stack for NVIDIA Blackwell (SM_120) and Linux Kernel 6.14. Achieving 59.0 t/s on DeepSeek-R1-32B using native FlashInfer backend. </td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/Dogwind221/dwguard-dsh-hmos/main/assets/icon.webp" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/Dogwind221/dwguard-dsh-hmos"> DwGuard for HarmonyOS </a> </td>
+        <td> A DeepSeek Harness (DSH) plugin for HarmonyOS app delivery: it freezes four-dimension acceptance criteria (function / aesthetic / performance / accessibility), runs an adversarial pre-review, hands the work to DevEco Code in Goal mode, then audits the delivery with independently gathered evidence (screenshots, UI layout trees, logs, measurements), files rework orders and records reusable lessons. 17 tools, 4 skills, MIT. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
