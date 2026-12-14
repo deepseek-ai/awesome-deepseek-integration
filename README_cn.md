@@ -42,6 +42,11 @@
 
 <table>
     <tr>
+        <td><img src="docs/aiopsterm/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
+        <td><a href="docs/aiopsterm/README.md">aiopsterm</a></td>
+        <td>基于 Apache-2.0 协议开源的跨平台桌面 AI 运维终端（支持 Windows、macOS 与 Linux），原生内置 DeepSeek 官方 API 与 DeepSeek Harness 状态通知集成，融合 SSH / 跳板机 / JumpServer、双栏 SFTP、免装远端 Agent 审批排障、多数据库强制只读 NL2SQL、飞书/Telegram 远程控端与双向受控 MCP。</td>
+    </tr>
+    <tr>
         <td><img src="docs/ETOS-LLM-Studio/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
         <td><a href="docs/ETOS-LLM-Studio/README.md">ETOS LLM Studio</a></td>
         <td>ETOS LLM Studio (ELS) 是一款专为 watchOS 与 iOS 深度定制的旗舰级 AI 客户端。它拥有“腕上智核”的独立交互体验、极简的律动美学设计以及全端联动的无缝体验。支持 DeepSeek 等多种模型，重塑你手腕上的 AI 交互维度。</td>

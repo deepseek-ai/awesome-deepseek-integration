@@ -46,6 +46,11 @@ English / [简体中文](https://github.com/deepseek-ai/awesome-deepseek-integra
 
 <table>
     <tr>
+        <td><img src="docs/aiopsterm/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
+        <td><a href="docs/aiopsterm/README.md">aiopsterm</a></td>
+        <td>An Apache-2.0 open-source desktop operations terminal for Windows, macOS, and Linux with native DeepSeek API &amp; DeepSeek Harness integration—combining SSH, bastions, JumpServer, and Dual-Pane SFTP with agentless remote-SSH troubleshooting, approval gates, read-only Database AI (NL2SQL), mobile IM terminal control, and two-way MCP.</td>
+    </tr>
+    <tr>
         <td><img src="docs/ETOS-LLM-Studio/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
         <td><a href="docs/ETOS-LLM-Studio/README.md">ETOS LLM Studio</a></td>
         <td>ETOS LLM Studio (ELS) is a flagship AI client explicitly tailored for watchOS and iOS. It features a watch-first design, aesthetic UI, seamless sync between devices, and deep system integration. Supports multiple models including DeepSeek, redefining AI interaction on your wrist.</td>
