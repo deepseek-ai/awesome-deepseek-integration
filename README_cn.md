@@ -1005,6 +1005,11 @@
         <td> <a href="https://github.com/sally-suite/open-office-copilot">Open Office Copilot</a> </td>
         <td> Open Office Copilot 是一个开源的 Office 助手，支持 Microsoft Office 和 Google Workspace，基于 AI-Agent。它可以帮助你在 Word 中写作、在 PowerPoint 中生成幻灯片、在 Excel 中分析数据、在 Outlook 里帮你生成邮件等，现在已经集成了 DeepSeek。</td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/xns-cloud/xns-agent-plugin/main/assets/logo-400.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/xns-cloud/xns-agent-plugin"> XNS Cloud Storage </a> </td>
+        <td> 让运行 DeepSeek 模型的 AI 编程助手（如 Cline）设置并使用 XNS 兼容 S3 的云对象存储的技能包和 MCP 服务器：在 Docker 中启动 XNS Relayer 网关，并通过 xns 命令行、AWS CLI、rclone 和 boto3 读写数据。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>
