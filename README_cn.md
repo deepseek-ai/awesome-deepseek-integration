@@ -921,6 +921,11 @@
 
 <table>
     <tr>
+        <td> <img src="./docs/manifest/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/mnfst/manifest"> Manifest </a> </td>
+        <td> 开源（MIT）LLM 网关，可自行部署。添加你的 DeepSeek API 密钥，即可通过一个端点将请求路由到 DeepSeek 及其他 700 多个模型；每个虚拟密钥可设置预算，DeepSeek 的提示缓存命中也会计入成本。 </td>
+    </tr>
+    <tr>
         <td></td>
         <td> <a href="https://github.com/lunary-ai/abso/blob/main/README.md"> Abso </a></td>
         <td> TypeScript SDK 使用 OpenAI 格式与任何 LLM 提供商进行交互。 </td>

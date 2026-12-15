@@ -806,6 +806,11 @@ DeepSeek API を人気のソフトウェアに統合します。API キーを取
 
 <table>
     <tr>
+        <td> <img src="./docs/manifest/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/mnfst/manifest"> Manifest </a> </td>
+        <td> セルフホスト可能なオープンソース（MIT）の LLM ゲートウェイ。DeepSeek の API キーを追加すると、1 つのエンドポイントから DeepSeek を含む 700 以上のモデルにリクエストをルーティングできます。仮想キーごとに予算を設定でき、DeepSeek のプロンプトキャッシュヒットもコストに反映されます。 </td>
+    </tr>
+    <tr>
         <td style="font-size: 64px">🤖</td>
         <td> <a href="https://github.com/wangrongding/wechat-bot/blob/main/README.md"> Wechat-Bot </a></td>
         <td> WeChaty をベースに、DeepSeek とその他の AI サービスを組み合わせた WeChat ボットです。 </td>

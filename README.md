@@ -1144,7 +1144,7 @@ The purpose is to build infrastructure in the field of large models, through the
 
 <table>
     <tr>
-        <td> <img src="https://manifest.build/images/favicon.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <img src="./docs/manifest/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/mnfst/manifest"> Manifest </a> </td>
         <td> Open-source (MIT) LLM gateway you can self-host. Add your DeepSeek API key and route requests to DeepSeek and 700+ other models from one endpoint, with a budget per virtual key and DeepSeek prompt cache hits counted in the cost. </td>
     </tr>

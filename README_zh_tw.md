@@ -988,6 +988,11 @@
 
 <table>
     <tr>
+        <td> <img src="./docs/manifest/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/mnfst/manifest"> Manifest </a> </td>
+        <td> 開源（MIT）LLM 閘道，可自行部署。加入你的 DeepSeek API 金鑰，即可透過單一端點將請求路由到 DeepSeek 及其他 700 多個模型；每個虛擬金鑰可設定預算，DeepSeek 的提示快取命中也會計入成本。 </td>
+    </tr>
+    <tr>
         <td> <img src="./docs/aimlapi/aimlapi_logo.png"  alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://docs.aimlapi.com/api-references/text-models-llm?utm_source=awesome-deepseek-integrations&utm_medium=github&utm_campaign=integration"> AI/ML API </a> </td>
         <td> AI/ML API 讓使用者只需透過一個 API，就能以企業級的方式存取 200 種以上的模型。 這包括 Deepseek R1 和 V3，以及封閉和開源模型。 所有服務的正常運行時間均為 99%，並提供 24/7 全天候的人力支援。</td>

@@ -923,6 +923,11 @@ Integra la API de DeepSeek en softwares populares. Accede a la [Plataforma Abier
 
 <table>
     <tr>
+        <td> <img src="./docs/manifest/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/mnfst/manifest"> Manifest </a> </td>
+        <td> Gateway LLM de código abierto (MIT) que puedes alojar tú mismo. Añade tu clave API de DeepSeek y enruta las solicitudes a DeepSeek y a más de 700 modelos desde un único endpoint, con un presupuesto por clave virtual y los aciertos de caché de prompts de DeepSeek incluidos en el coste. </td>
+    </tr>
+    <tr>
         <td> <img src="https://i.imgur.com/IsQYInJ.png" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/djcopley/ShellOracle/"> ShellOracle </a> </td>
         <td> Una utilidad de terminal para la generación inteligente de comandos shell. </td>
