@@ -557,6 +557,11 @@ With these functionalities, the AI assistant can summarize key points within an 
         <td> <a href="https://github.com/songquanpeng/one-api">One API</a> </td>
         <td> One API is a LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.</td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/yunjianmanbu/pilot/main/build/icon.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/yunjianmanbu/pilot">Pilot</a> </td>
+        <td> Pilot is an open-source desktop AI coding agent that works inside a local workspace folder: reads, searches and edits files with precise patches, runs whitelisted commands, shows unified diffs with per-file undo, and rolls back to checkpoints. Supports DeepSeek-V4 (deepseek-v4-pro / deepseek-flash, 1M context), with approvals, memory, scheduled tasks and a stdio MCP client. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
