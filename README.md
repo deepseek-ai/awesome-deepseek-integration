@@ -1144,6 +1144,11 @@ The purpose is to build infrastructure in the field of large models, through the
 
 <table>
     <tr>
+        <td> <img src="https://manifest.build/images/favicon.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/mnfst/manifest"> Manifest </a> </td>
+        <td> Open-source (MIT) LLM gateway you can self-host. Add your DeepSeek API key and route requests to DeepSeek and 700+ other models from one endpoint, with a budget per virtual key and DeepSeek prompt cache hits counted in the cost. </td>
+    </tr>
+    <tr>
         <td> <img src="./docs/aimlapi/aimlapi_logo.png"  alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://docs.aimlapi.com/api-references/text-models-llm?utm_source=awesome-deepseek-integrations&utm_medium=github&utm_campaign=integration"> AI/ML API </a> </td>
         <td> AI/ML API gives users enterprise-grade access to 200+ models with just one API. This includes Deepseek R1 and V3, alongside closed and open-source models. All at 99% uptime and with 24/7 human support.</td>
@@ -1204,11 +1209,6 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <img src="https://framerusercontent.com/images/8rF2JOaZ8l9AvM4H6ezliw44aI.png" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/BerriAI/litellm"> LiteLLM </a> </td>
         <td> Python SDK, Proxy Server (LLM Gateway) to call 100+ LLM APIs in OpenAI format. Supports DeepSeek AI with cost tracking as well. </td>
-    </tr>
-    <tr>
-        <td> <img src="https://manifest.build/images/favicon.png" alt="Icon" width="64" height="auto" /> </td>
-        <td> <a href="https://github.com/mnfst/manifest"> Manifest </a> </td>
-        <td> Open-source (MIT) LLM gateway you can self-host. Add your DeepSeek API key and route requests to DeepSeek and 700+ other models from one endpoint, with a budget per virtual key and DeepSeek prompt cache hits counted in the cost. </td>
     </tr>
     <tr>
         <td> <img src="https://i.postimg.cc/k5Z4YWjt/Screenshot-2025-01-23-at-6-08-01-PM.png" alt="Icon" width="64" height="auto" /> </td>
