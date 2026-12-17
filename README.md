@@ -1206,6 +1206,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> Python SDK, Proxy Server (LLM Gateway) to call 100+ LLM APIs in OpenAI format. Supports DeepSeek AI with cost tracking as well. </td>
     </tr>
     <tr>
+        <td style="font-size: 64px">🤖</td>
+        <td> <a href="https://github.com/ai-dashboad/ai-panel"> AI Panel </a> </td>
+        <td> Self-hosted AI API gateway (OpenAI/Anthropic/DeepSeek compatible) with upstream key pooling, hold-then-settle prepaid billing, per-user quotas, and admin console (Go + React, MIT). <a href="https://demo.ai.dtok.io">Demo</a> </td>
+    </tr>
+    <tr>
         <td> <img src="https://i.postimg.cc/k5Z4YWjt/Screenshot-2025-01-23-at-6-08-01-PM.png" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/mem0ai/mem0"> Mem0 </a> </td>
         <td> Mem0 enhances AI assistants with an intelligent memory layer, enabling personalized interactions and continuous learning over time. </td>
