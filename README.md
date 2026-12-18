@@ -557,6 +557,11 @@ With these functionalities, the AI assistant can summarize key points within an 
         <td> <a href="https://github.com/songquanpeng/one-api">One API</a> </td>
         <td> One API is a LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.</td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/ChristopherZhang11/bom-compliance-checker/main/docs/images/icon.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/ChristopherZhang11/bom-compliance-checker">BOM &amp; Spec Compliance Checker</a> </td>
+        <td> An open-source, pure-Python + SQLite compliance auditor that uses DeepSeek (or local LLMs) to extract brand, model, approved vendor, and spec rules from 100-page PDFs/RFPs/emails into editable JSON, then runs a deterministic 3-tier rule engine across hierarchical BOMs, bid equipment lists, and procurement AVL spreadsheets to export dual-sheet redlined Excel reports. Supports bilingual EN/ZH UI and Docker. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
