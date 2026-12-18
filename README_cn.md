@@ -471,6 +471,11 @@
         <td> <a href="https://www.aispire.info">AIspire</a> </td>
         <td> AIspire是一个辅助AI学术写作的全能助手，从学术问题解答、学术灵感发现、文献管理、辅助阅读到全自动化AI辅助写作，让你的科研更精准、更高效。 </td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/ChristopherZhang11/bom-compliance-checker/main/docs/images/icon.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/ChristopherZhang11/bom-compliance-checker">BOM &amp; 规范智能审计系统</a> </td>
+        <td> 开源的纯 Python + SQLite 合规校核与审计工具（支持中英双语一键切换与 Docker 部署），接入 DeepSeek 或本地大模型自动从百页 PDF 技术协议、招标书与变更邮件中提取品牌/型号/参数规则，再由确定性三级优先级引擎毫秒级校核多级 BOM、投标配置表与采购 AVL 清单，一键导出原表标红双页 Excel 报告。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>
