@@ -557,6 +557,11 @@ With these functionalities, the AI assistant can summarize key points within an 
         <td> <a href="https://github.com/songquanpeng/one-api">One API</a> </td>
         <td> One API is a LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.</td>
     </tr>
+    <tr>
+        <td></td>
+        <td><a href="https://tianji-ziwei-a26.pages.dev">Tianji Ziwei (天纪 · 紫微问道)</a></td>
+        <td>A DeepSeek-powered deterministic Ziwei Doushu (3-layer natal × decade × annual chart) and Yangzhai 64-hexagram web application with BYOK DeepSeek API support, plus an MIT open-source Agent Skill & zero-dependency STDIO MCP server (<a href="https://github.com/xuejinwei97/tianji-ziwei-skill">tianji-ziwei-skill</a>).</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>

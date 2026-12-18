@@ -432,6 +432,11 @@ Integra la API de DeepSeek en softwares populares. Accede a la [Plataforma Abier
         <td> <a href="https://turtlenoir.com/"> Turtle Noir </a> </td>
         <td> <a href="https://turtlenoir.com/"> Turtle Noir </a> Un juego de enigmas de pensamiento lateral tipo "Sopa de Tortuga" con un anfitrión de IA basado en DeepSeek, disponible para uno o varios jugadores. La IA modera la partida e interactúa con humor, guiando la deducción mediante respuestas de "Sí / No / Irrelevante". Ofrece una experiencia inmersiva con una fuerte atmósfera narrativa, gestión del ritmo y un sistema de pistas para evitar bloqueos. Integra búsqueda vectorial y DeepSeek para evitar la repetición de acertijos e incluye moderación de contenido. Ideal para entrenar la creatividad y como entretenimiento social en línea. </td>
     </tr>
+    <tr>
+        <td></td>
+        <td><a href="https://tianji-ziwei-a26.pages.dev">Tianji Ziwei (天纪 · 紫微问道)</a></td>
+        <td>Aplicación web impulsada por DeepSeek para cartas deterministas de Ziwei Doushu (3 capas: natal × década × anual) y 64 hexagramas Yangzhai con soporte BYOK para DeepSeek API, acompañada de un Agent Skill y servidor STDIO MCP de código abierto MIT (<a href="https://github.com/xuejinwei97/tianji-ziwei-skill">tianji-ziwei-skill</a>).</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#tabla-de-contenidos">^ Volver al índice ^</a></p>

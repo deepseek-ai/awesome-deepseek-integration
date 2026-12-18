@@ -404,6 +404,11 @@ DeepSeek API を人気のソフトウェアに統合します。API キーを取
         <td> <a href="https://github.com/guyoung/AIMatrices/blob/main/README.md">AIMatrices</a> </td>
         <td>AIMatricesは、効率的で便利なaiアプリケーション開発体験を開発者に提供するために設計された、軽量、高性能、スケーラブルでオープンソースのaiアプリケーション迅速構築プラットフォームです。複数の高度なテクノロジとツールを統合することで、複雑なコードをゼロから作成することなく、ユーザーがaiアプリケーションを迅速に構築、展開、維持できるようになります。</td>
     </tr>
+    <tr>
+        <td></td>
+        <td><a href="https://tianji-ziwei-a26.pages.dev">Tianji Ziwei (天紀・紫微問道)</a></td>
+        <td>DeepSeek を活用した決定論的な紫微斗数三層命盤（本命×大限×流年）および陽宅 64 卦 Web アプリ（BYOK DeepSeek API 対応）。MIT オープンソースの Agent Skill・ゼロ依存 STDIO MCP サーバー（<a href="https://github.com/xuejinwei97/tianji-ziwei-skill">tianji-ziwei-skill</a>）も提供。</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目次">^ 目次に戻る ^</a></p>
