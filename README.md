@@ -1148,6 +1148,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://docs.aimlapi.com/api-references/text-models-llm?utm_source=awesome-deepseek-integrations&utm_medium=github&utm_campaign=integration"> AI/ML API </a> </td>
         <td> AI/ML API gives users enterprise-grade access to 200+ models with just one API. This includes Deepseek R1 and V3, alongside closed and open-source models. All at 99% uptime and with 24/7 human support.</td>
     </tr>
+    <tr>
+        <td> <img src="./docs/nodehelix/nodehelix_logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://nodehelix.io/lp/deepseek-discount"> NodeHelix </a> </td>
+        <td> NodeHelix is an OpenAI-compatible API gateway from Indonesia that serves DeepSeek V4.1 Flash, V4.1 Flash Economy and V4 Pro, billed per use from a prepaid rupiah balance (QRIS or Indonesian bank transfer), with a 1M token context window, tool calling, JSON mode and prompt caching.</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
