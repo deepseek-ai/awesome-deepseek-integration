@@ -471,6 +471,11 @@
         <td> <a href="https://www.aispire.info">AIspire</a> </td>
         <td> AIspire是一个辅助AI学术写作的全能助手，从学术问题解答、学术灵感发现、文献管理、辅助阅读到全自动化AI辅助写作，让你的科研更精准、更高效。 </td>
     </tr>
+    <tr>
+        <td></td>
+        <td><a href="https://tianji-ziwei-a26.pages.dev">天纪 · 紫微问道 (Tianji Ziwei)</a></td>
+        <td>基于 DeepSeek 的确定性紫微斗数三层叠宫排盘（本命×大限×流年、正月初一换年、1986–1991 中国夏令时预警）与《天纪》阳宅 64 卦 Web 应用，支持自带 DeepSeek API Key（BYOK），配套 MIT 开源 Agent Skill 与零依赖 STDIO MCP Server（<a href="https://github.com/xuejinwei97/tianji-ziwei-skill">tianji-ziwei-skill</a>）。</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>
