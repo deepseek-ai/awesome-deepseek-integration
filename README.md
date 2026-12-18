@@ -786,6 +786,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://www.lanyingim.com">蓝莺IM<br/></a> </td>
         <td> <b>AI Chatbot SDK with IM cloud service</b>, <br/> Cross-platform (iOS, Android, Web, PC, Linux) <a href="https://github.com/maxim-top/maxim-bistro">chat SDK</a> and AI Agent platform. <br/> Easily integrates into apps, and supports WeChat and official accounts. <br/> Native DeepSeek support, no API-Key needed.</td>
     </tr>
+    <tr>
+        <td> <img src="https://www.spacesos.com/favicon.ico" alt="Spaces" width="64" height="auto" /> </td>
+        <td> <a href="https://www.spacesos.com">Spaces</a><br/>(WhatsApp, Instagram, LinkedIn, Messenger) </td>
+        <td>Hosted remote MCP server (https://api.spacesos.com/mcp) and REST API that connects DeepSeek and other AI agents to WhatsApp, Instagram, LinkedIn, and Messenger. Free plan for one account, no card, then $19 per connected account a month. LinkedIn requires the paid plan.</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
