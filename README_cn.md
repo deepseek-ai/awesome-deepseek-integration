@@ -43,8 +43,8 @@
 <table>
     <tr>
         <td><img src="docs/Sol-Next/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
-        <td><a href="docs/Sol-Next/README.md">Sol Next</a></td>
-        <td>Sol Next（`v0.1.0-beta` 第一版公开测试版，Apache-2.0，仅支持 Android 10–16，不支持鸿蒙系统）是聚焦“快与省 Token”的开源 System-0 移动智能体（附同仓学术论文）：支持 System-0 零上下文膨胀技能结晶（`5–200 ms` / 0 Token）、双级界面树压缩（首跑省 90.7% Token）、零内置密钥自由配置 DeepSeek/Ollama 与 Rust MCP Server。</td>
+        <td><a href="docs/Sol-Next/README.md">codex go</a></td>
+        <td>codex go（`v0.1.0-beta` 第一版公开测试版，Apache-2.0，仅支持 Android 10–16，不支持鸿蒙系统）是聚焦“快与省 Token”的开源 System-0 移动智能体（附同仓学术论文）：支持 System-0 零上下文膨胀技能结晶（`5–200 ms` / 0 Token）、双级界面树压缩（首跑省 90.7% Token）、零内置密钥自由配置 DeepSeek/Ollama 与 Rust MCP Server。</td>
     </tr>
     <tr>
         <td><img src="docs/ETOS-LLM-Studio/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
