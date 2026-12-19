@@ -45,6 +45,11 @@ English / [简体中文](https://github.com/deepseek-ai/awesome-deepseek-integra
 ###  <span id="applications">Applications</span>
 
 <table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/tudor-22/Ergo/main/plain.png" alt="Icon" width="64" height="auto" /></td>
+<td><a href="https://github.com/tudor-22/Ergo">Ergo</a></td>
+<td>Ergo is a local-first desktop AI workspace for chat, coding, deep research and browser automation on macOS. It runs local models (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers including DeepSeek, with computer use, persistent memory and MCP support. Open-source under Apache-2.0.</td>
+</tr>
     <tr>
         <td><img src="docs/ETOS-LLM-Studio/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
         <td><a href="docs/ETOS-LLM-Studio/README.md">ETOS LLM Studio</a></td>
