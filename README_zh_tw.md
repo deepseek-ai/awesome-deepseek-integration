@@ -992,6 +992,11 @@
         <td> <a href="https://docs.aimlapi.com/api-references/text-models-llm?utm_source=awesome-deepseek-integrations&utm_medium=github&utm_campaign=integration"> AI/ML API </a> </td>
         <td> AI/ML API 讓使用者只需透過一個 API，就能以企業級的方式存取 200 種以上的模型。 這包括 Deepseek R1 和 V3，以及封閉和開源模型。 所有服務的正常運行時間均為 99%，並提供 24/7 全天候的人力支援。</td>
     </tr>
+    <tr>
+        <td> <img src="https://image.onbb.top/i/2026/01/20/696f9c43f1154.ico" alt="MixAI" width="64" height="auto" /> </td>
+        <td> <a href="https://imixai.xyz/">MixAI</a> </td>
+        <td> MixAI 是提供 DeepSeek 模型的第三方 API 閘道。使用者可從<a href="https://imixai.xyz/pricing">公開模型目錄</a>選取模型 ID，再透過相容於 OpenAI 的用戶端及 MixAI API 金鑰呼叫模型。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目錄">^ 返回目錄 ^</a></p>

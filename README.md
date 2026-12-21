@@ -1148,6 +1148,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://docs.aimlapi.com/api-references/text-models-llm?utm_source=awesome-deepseek-integrations&utm_medium=github&utm_campaign=integration"> AI/ML API </a> </td>
         <td> AI/ML API gives users enterprise-grade access to 200+ models with just one API. This includes Deepseek R1 and V3, alongside closed and open-source models. All at 99% uptime and with 24/7 human support.</td>
     </tr>
+    <tr>
+        <td> <img src="https://image.onbb.top/i/2026/01/20/696f9c43f1154.ico" alt="MixAI" width="64" height="auto" /> </td>
+        <td> <a href="https://imixai.xyz/">MixAI</a> </td>
+        <td> MixAI is a third-party gateway for DeepSeek models. Use an OpenAI-compatible client with a MixAI API key and select a model ID from the <a href="https://imixai.xyz/pricing">public model catalog</a>. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
