@@ -557,6 +557,11 @@ With these functionalities, the AI assistant can summarize key points within an 
         <td> <a href="https://github.com/songquanpeng/one-api">One API</a> </td>
         <td> One API is a LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.</td>
     </tr>
+    <tr>
+        <td><img src="https://apollox.app/brand/web-app-manifest-512x512.png" alt="Apollo (ApolloX AI)" width="64" height="auto" /></td>
+        <td><a href="https://apollox.app/en">Apollo (ApolloX AI)</a></td>
+        <td>A local-first multi-model AI desktop workspace and MCP client for Windows and Linux. Offers built-in DeepSeek V4 Pro / DeepSeek Flash on the free tier plus $0-markup Cloud BYOK for your own DeepSeek API key, local persistent memory (@apollox/soul), Git worktree coding workflows, 51 plugins/skills, and Remote OAuth 2.1 MCP.</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
