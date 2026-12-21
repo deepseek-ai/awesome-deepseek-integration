@@ -1156,6 +1156,11 @@ The purpose is to build infrastructure in the field of large models, through the
 
 <table>
     <tr>
+        <td> <img src="https://goldvmmanager.com/assets/og-cover-20261216.jpg" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/wbw20000/gold-vm-manager"> Gold VM Manager </a></td>
+        <td> Open-source macOS app that runs Claude Code and other coding agents inside isolated Apple Silicon VMs, each with its own proxy egress, so agents never touch your host files; a $29 sub-agent packs Claude Code into any agent system for one-line task dispatch. </td>
+    </tr>
+    <tr>
         <td> <img src="https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/icon.svg" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://mlflow.org/docs/latest/tracing/integrations/deepseek"> MLflow </a></td>
         <td> Open-source MLOps / LLMOps platform for build, test, deploy, and monitor AI applications with DeepSeek. </td>
