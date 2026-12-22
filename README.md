@@ -557,6 +557,11 @@ With these functionalities, the AI assistant can summarize key points within an 
         <td> <a href="https://github.com/songquanpeng/one-api">One API</a> </td>
         <td> One API is a LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.</td>
     </tr>
+    <tr>
+        <td width=80> <img src="docs/freedive/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/wawo-123/freedive">Freedive for Windows</a> </td>
+        <td> <a href="https://github.com/wawo-123/freedive">Freedive for Windows</a> is a native Windows 10/11 full-duplex voice & real-time desktop AI agent powered by DeepSeek (including <code>deepseek:deepseek-flash</code> multimodal vision and native voice-to-DeepSeek Harness task handoff). It features 2–9 ms deterministic local fast paths, WASAPI/WebRTC AEC voice barge-in, built-in offline Faster-Whisper / Qwen3-ASR, UIA + WinRT OCR live screen grounding, on-screen annotations, a multi-mode Windows Paint studio, and a standalone x64 MSI installer. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
