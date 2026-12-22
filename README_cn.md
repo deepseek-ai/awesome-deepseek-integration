@@ -471,6 +471,11 @@
         <td> <a href="https://www.aispire.info">AIspire</a> </td>
         <td> AIspire是一个辅助AI学术写作的全能助手，从学术问题解答、学术灵感发现、文献管理、辅助阅读到全自动化AI辅助写作，让你的科研更精准、更高效。 </td>
     </tr>
+    <tr>
+        <td width=80> <img src="docs/freedive/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/wawo-123/freedive/blob/main/README_ZH.md">Freedive for Windows</a> </td>
+        <td> <a href="https://github.com/wawo-123/freedive/blob/main/README_ZH.md">Freedive for Windows</a> 是面向 Windows 10/11 深度重构的全双工语音与实时桌面 AI 智能体，原生支持 DeepSeek（<code>deepseek:deepseek-flash</code> 多模态视觉规划与一句话跨应用转交 DeepSeek Harness 任务），具备 2–9 ms 本地直达路由、WASAPI/WebRTC 回声消除全双工插话、内置离线 Faster-Whisper / Qwen3-ASR 语音输入、UIA + WinRT OCR 实时读屏问答与悬浮画圈指引、多模式 Windows 画图引擎，并提供独立 x64 MSI 安装包。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>
