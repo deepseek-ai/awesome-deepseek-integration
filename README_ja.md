@@ -404,6 +404,11 @@ DeepSeek API を人気のソフトウェアに統合します。API キーを取
         <td> <a href="https://github.com/guyoung/AIMatrices/blob/main/README.md">AIMatrices</a> </td>
         <td>AIMatricesは、効率的で便利なaiアプリケーション開発体験を開発者に提供するために設計された、軽量、高性能、スケーラブルでオープンソースのaiアプリケーション迅速構築プラットフォームです。複数の高度なテクノロジとツールを統合することで、複雑なコードをゼロから作成することなく、ユーザーがaiアプリケーションを迅速に構築、展開、維持できるようになります。</td>
     </tr>
+    <tr>
+        <td width=80> <img src="docs/freedive/assets/logo.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/wawo-123/freedive">Freedive for Windows</a> </td>
+        <td> <a href="https://github.com/wawo-123/freedive">Freedive for Windows</a> は、DeepSeek（<code>deepseek:deepseek-flash</code> マルチモーダル視覚計画および DeepSeek Harness 音声タスク連携）に対応した Windows 10/11 ネイティブの全二重音声・リアルタイムデスクトップ AI エージェントです。2〜9 ms のローカル高速ルーティング、WASAPI/WebRTC AEC バージイン、オフライン Faster-Whisper / Qwen3-ASR、UIA + WinRT OCR 画面理解と画面注釈、マルチモードペイントエンジンを備え、スタンドアロン x64 MSI インストーラーで提供されます。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目次">^ 目次に戻る ^</a></p>
