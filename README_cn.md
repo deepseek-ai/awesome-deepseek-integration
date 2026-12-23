@@ -783,6 +783,11 @@
         <td> <a href="https://www.chatgot.io/"> ChatGOT </a> </td>
         <td> 一个免费的AI聊天机器人助手，用于提高生产力 </td>
     </tr>
+    <tr>
+        <td> <img src="https://belliedmonkey.cc/icon.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://belliedmonkey.cc/zh-CN/"> 大肚猴翻译（BelliedMonkey Translator） </a> </td>
+        <td> GPL-3.0 开源双语对照网页翻译、YouTube 整句双语字幕与遗忘曲线复习卡扩展，原生支持 Safari（iPhone/iPad/Mac）、Chrome 与 Firefox，内置 DeepSeek 自带 Key 直连、无订阅 (<a href="./docs/belliedmonkey_translator/README_cn.md">配置指南</a> · <a href="https://github.com/belliedmonkey/belliedmonkey-translator">GitHub</a>)。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>
