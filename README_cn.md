@@ -575,6 +575,11 @@
         <td> <a href="https://github.com/TencentCloudADP/Youtu-GraphRAG"> Youtu-GraphRAG </a> </td>
         <td>Youtu-GraphRAG是腾讯优图实验室开源的图检索增强生成新范式，通过Schema连接两个智能体，在图构建、索引和检索上实现垂直统一和认知闭环，以领先的落地级图构建与推理能力推动GraphRAG进入新的阶段。</td>
     </tr>
+    <tr>
+        <td width="80"> <img src="docs/web-notebook-mcp/assets/logo.svg" alt="web-notebook-mcp icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/deepseek-ai/awesome-deepseek-integration/blob/main/docs/web-notebook-mcp/README_cn.md"> web-notebook-mcp </a> </td>
+        <td> <a href="https://github.com/EthYusuf/web-notebook-mcp">web-notebook-mcp</a> 是一个轻量级 MCP 服务与可溯源网页学习工作流，内置 DeepSeek API（OpenAI 兼容接口）客户端。自动过滤网页噪音并切分为编号段落，支持基于 IDF 检索的严格 <code>[n]</code> 行内引用问答与交互式学习卡片。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>
