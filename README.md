@@ -1148,6 +1148,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://docs.aimlapi.com/api-references/text-models-llm?utm_source=awesome-deepseek-integrations&utm_medium=github&utm_campaign=integration"> AI/ML API </a> </td>
         <td> AI/ML API gives users enterprise-grade access to 200+ models with just one API. This includes Deepseek R1 and V3, alongside closed and open-source models. All at 99% uptime and with 24/7 human support.</td>
     </tr>
+    <tr>
+        <td> <img src="https://getapi.trade/getapi-mark-dark.svg" alt="GetAPI" width="64" height="auto" /> </td>
+        <td> <a href="https://getapi.trade/pricing?lang=en"> GetAPI </a> </td>
+        <td> Unified pay-as-you-go LLM API gateway providing OpenAI-compatible access to DeepSeek (including V4 Pro, V4.1 Flash, and uncensored/abliterated variants) alongside GPT, Claude, and Grok from one key and balance with zero prompt content logging and ready-to-use setup guides for coding agents and SDKs. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
