@@ -46,6 +46,11 @@ English / [简体中文](https://github.com/deepseek-ai/awesome-deepseek-integra
 
 <table>
     <tr>
+        <td><img src="https://ps.w.org/tranzly/assets/icon-128x128.png" alt="Icon" width="64" height="auto" /></td>
+        <td><a href="https://wordpress.org/plugins/tranzly/">Tranzly</a></td>
+        <td>Tranzly is a free WordPress translation plugin on WordPress.org. Each translation is a real post, page, product or term with its own translated URL, hreflang and sitemap entry. Translate with DeepL or your own AI key, with DeepSeek as a built-in provider (any OpenAI-compatible server also works), and unlimited languages in the free edition.</td>
+    </tr>
+    <tr>
         <td><img src="docs/ETOS-LLM-Studio/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
         <td><a href="docs/ETOS-LLM-Studio/README.md">ETOS LLM Studio</a></td>
         <td>ETOS LLM Studio (ELS) is a flagship AI client explicitly tailored for watchOS and iOS. It features a watch-first design, aesthetic UI, seamless sync between devices, and deep system integration. Supports multiple models including DeepSeek, redefining AI interaction on your wrist.</td>
