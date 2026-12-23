@@ -929,6 +929,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://www.chatgot.io/"> ChatGOT </a> </td>
         <td> A free AI chatbot assistant for enhancing productivity </td>
     </tr>
+    <tr>
+        <td> <img src="https://belliedmonkey.cc/icon.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://belliedmonkey.cc/"> BelliedMonkey Translator </a> </td>
+        <td> GPL-3.0 open-source bilingual webpage translation, sentence-matched YouTube dual subtitles &amp; forgetting-curve review cards for Safari (iPhone/iPad/Mac), Chrome, and Firefox — bring your own DeepSeek API key (<a href="./docs/belliedmonkey_translator/README.md">Guide</a> · <a href="https://github.com/belliedmonkey/belliedmonkey-translator">GitHub</a>). </td>
+    </tr>
 </table>
 
 
