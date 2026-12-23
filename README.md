@@ -1148,6 +1148,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://docs.aimlapi.com/api-references/text-models-llm?utm_source=awesome-deepseek-integrations&utm_medium=github&utm_campaign=integration"> AI/ML API </a> </td>
         <td> AI/ML API gives users enterprise-grade access to 200+ models with just one API. This includes Deepseek R1 and V3, alongside closed and open-source models. All at 99% uptime and with 24/7 human support.</td>
     </tr>
+    <tr>
+        <td> <img src="https://dl.new/apple-touch-icon.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://dl.new"> dl.new </a> </td>
+        <td> Flat-rate subscription for DeepSeek V4.1 Flash and other open models inside any coding agent (Claude Code, Codex, OpenCode, Cline, Zed). One key with OpenAI- and Anthropic-compatible endpoints, a free tier of 10M DeepSeek tokens a week with no card (95.5% caching applied), and an open-source installer and router (Apache 2.0). </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
