@@ -783,6 +783,11 @@
         <td> <a href="https://www.chatgot.io/"> ChatGOT </a> </td>
         <td> 一个免费的AI聊天机器人助手，用于提高生产力 </td>
     </tr>
+    <tr>
+        <td> <img src="./docs/BlueBlox/assets/icon.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://blueblox.global"> BlueBlox AI Sidebar </a> </td>
+        <td> 免费免登录的 Chrome、Edge 与 Firefox 侧边栏插件（1.18 MB，Alt+S 唤起），内置 DeepSeek V4.1 Flash 与 Gemini 4 Helium 双模型同屏对比，支持网页问答、5 MB PDF/Word/Excel 对话、YouTube [MM:SS] 时间轴摘要与 58 种语言原地网页翻译。 </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目录">^ 返回目录 ^</a></p>

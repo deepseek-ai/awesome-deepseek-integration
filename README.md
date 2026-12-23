@@ -929,6 +929,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://www.chatgot.io/"> ChatGOT </a> </td>
         <td> A free AI chatbot assistant for enhancing productivity </td>
     </tr>
+    <tr>
+        <td> <img src="./docs/BlueBlox/assets/icon.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://blueblox.global"> BlueBlox AI Sidebar </a> </td>
+        <td> Free no-login Chrome, Edge, and Firefox AI sidebar (1.18 MB, Alt+S) running DeepSeek V4.1 Flash and Gemini 4 Helium side by side for webpage, 5 MB PDF/Word/Excel, and YouTube [MM:SS] Q&amp;A plus 58-language in-place translation. </td>
+    </tr>
 </table>
 
 
