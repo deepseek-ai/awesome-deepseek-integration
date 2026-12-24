@@ -1310,6 +1310,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://github.com/informatico-madrid/blackwell-linux-infra-optimizer"> Blackwell Linux Infra Optimizer </a> </td>
         <td> Optimized vLLM stack for NVIDIA Blackwell (SM_120) and Linux Kernel 6.14. Achieving 59.0 t/s on DeepSeek-R1-32B using native FlashInfer backend. </td>
     </tr>
+    <tr>
+        <td style="font-size: 64px">⚡</td>
+        <td> <a href="https://github.com/liubinwork-ux/chinese-llm-coding-kit"> chinese-llm-coding-kit </a> </td>
+        <td> Zero-dependency Node.js CLI, config templates, and streaming TTFT benchmark for running DeepSeek V4.1 Flash / V4 Pro and other Chinese LLMs in Claude Code, OpenCode, Cursor, and Cline (supports official API keys and OpenAI/Anthropic-compatible gateways). </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
