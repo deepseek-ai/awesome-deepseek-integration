@@ -1310,6 +1310,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://github.com/informatico-madrid/blackwell-linux-infra-optimizer"> Blackwell Linux Infra Optimizer </a> </td>
         <td> Optimized vLLM stack for NVIDIA Blackwell (SM_120) and Linux Kernel 6.14. Achieving 59.0 t/s on DeepSeek-R1-32B using native FlashInfer backend. </td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/crossly-dev/crossly-claude-plugin/main/assets/logo.svg" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/crossly-dev/langchain-crossly/blob/main/docs/deepseek.md"> Crossly </a> </td>
+        <td> Run a reselling store with DeepSeek: crosspost listings to eBay, Poshmark, Mercari and Depop, read sales, answer offers and fix stock through Crossly's LangChain tools or MCP server. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
