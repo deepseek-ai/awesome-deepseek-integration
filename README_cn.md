@@ -926,6 +926,11 @@
         <td> TypeScript SDK 使用 OpenAI 格式与任何 LLM 提供商进行交互。 </td>
     </tr>
     <tr>
+        <td> <img src="https://yuantouapi.com/sky/mark.svg" alt="源头 API" width="64" height="auto" /> </td>
+        <td> <a href="https://yuantouapi.com"> 源头 API (Yuantou API) </a> </td>
+        <td> 统一 OpenAI / Anthropic 多协议大模型网关，支持 DeepSeek V4.1 Flash / V4 Pro（低至 ¥0.50/1M）、Qwen3.8-Max、GLM-5.3、Kimi K3、MiniMax-M4 与 Claude/GPT/Gemini，公开透明倍率（0 个 37.5x 隐藏暗坑），附免费在线防坑体检工具（<a href="https://yuantouapi.com/check">/check</a>）、省钱计算器（<a href="https://yuantouapi.com/calc">/calc</a>）及开源 <a href="https://github.com/yitanwang60-bot/claude-code-deepseek-skills">Claude Code + DeepSeek 技能包</a>。 </td>
+    </tr>
+    <tr>
         <td> <img src="https://i.imgur.com/IsQYInJ.png" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/djcopley/ShellOracle/"> ShellOracle </a> </td>
         <td> 一种用于智能 shell 命令生成的终端工具。 </td>
