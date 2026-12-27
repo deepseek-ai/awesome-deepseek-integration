@@ -992,6 +992,11 @@
         <td> <a href="https://docs.aimlapi.com/api-references/text-models-llm?utm_source=awesome-deepseek-integrations&utm_medium=github&utm_campaign=integration"> AI/ML API </a> </td>
         <td> AI/ML API 讓使用者只需透過一個 API，就能以企業級的方式存取 200 種以上的模型。 這包括 Deepseek R1 和 V3，以及封閉和開源模型。 所有服務的正常運行時間均為 99%，並提供 24/7 全天候的人力支援。</td>
     </tr>
+    <tr>
+        <td> <img src="https://avatars.githubusercontent.com/u/213847495?s=200&v=4" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://docs.wafer.ai/serverless"> Wafer </a> </td>
+        <td> Wafer 是面向開源模型的無伺服器推論 API，透過與 OpenAI 相容的端點（https://pass.wafer.ai/v1）提供 DeepSeek-V4-Pro 與 DeepSeek-V4.1-Flash，按 token 計費，快取輸入另有單獨價格。</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#目錄">^ 返回目錄 ^</a></p>
