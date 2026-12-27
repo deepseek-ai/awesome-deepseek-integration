@@ -565,6 +565,11 @@ With these functionalities, the AI assistant can summarize key points within an 
 
 <table>
     <tr>
+        <td width=80><img src="https://raw.githubusercontent.com/xiaobaijiadepugongyingpai-coder/dsh-crew-x/main/docs/assets/market-01-overview.png" alt="DSH Crew X" width="64" height="auto" /></td>
+        <td><a href="https://github.com/xiaobaijiadepugongyingpai-coder/dsh-crew-x">DSH Crew X</a></td>
+        <td>Production-grade MCP worker orchestrator for DeepSeek Harness (DSH). Dispatches parallel read/write coding, audits, and persistent multi-turn debugging from Claude Code, Codex, Antigravity, and Grok to sandboxed DSH workers—supporting DeepSeek and custom model tiers configured in DSH, with per-cwd write locks, zero-polling watch, streaming stall guards, and Windows worktree fallback.</td>
+    </tr>
+    <tr>
         <td width=80> <img src="https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/smolagents/mascot_smol.png" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/huggingface/smolagents/tree/main"> smolagents </a> </td>
         <td> The simplest way to build great agents. Agents write python code to call tools and orchestrate other agents. Priority support for open models like DeepSeek-R1!  </td>
