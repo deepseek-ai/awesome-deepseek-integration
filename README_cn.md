@@ -42,6 +42,11 @@
 
 <table>
     <tr>
+        <td><img src="docs/Deep-Chat-Youth/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
+        <td><a href="docs/Deep-Chat-Youth/README.md">DeepSeek 青春版（Deep-Chat-Youth）</a></td>
+        <td>DeepSeek 青春版是给老安卓 / 旧手机用的 367 KB 原生 AI 聊天 App：一个 APK 通用 Android 2.0.1 / 2.1 / 2.2 / 2.3 / 4.x（minSdk 6，纯 Java，无需 root）。直连 DeepSeek API（自备 Key），支持发图、按住说话语音输入、Markdown 排版、可选联网搜索和角色卡，适合装不上新版 DeepSeek App 的安卓 2.x 老设备。</td>
+    </tr>
+    <tr>
         <td><img src="docs/ETOS-LLM-Studio/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
         <td><a href="docs/ETOS-LLM-Studio/README.md">ETOS LLM Studio</a></td>
         <td>ETOS LLM Studio (ELS) 是一款专为 watchOS 与 iOS 深度定制的旗舰级 AI 客户端。它拥有“腕上智核”的独立交互体验、极简的律动美学设计以及全端联动的无缝体验。支持 DeepSeek 等多种模型，重塑你手腕上的 AI 交互维度。</td>
