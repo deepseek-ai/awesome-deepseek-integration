@@ -46,6 +46,11 @@ English / [简体中文](https://github.com/deepseek-ai/awesome-deepseek-integra
 
 <table>
     <tr>
+        <td><img src="docs/Deep-Chat-Youth/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
+        <td><a href="docs/Deep-Chat-Youth/README.md">DeepSeek Youth (Deep-Chat-Youth)</a></td>
+        <td>DeepSeek Youth is a tiny (~367 KB) native AI chat client for old Android phones: one APK supports Android 2.0.1 / 2.1 / 2.2 / 2.3 / 4.x (minSdk 6, pure Java, no root). It connects directly to the DeepSeek API with the user's own key and includes photo input, hold-to-talk voice input, Markdown rendering, optional web search and character cards — made for legacy Android 2.x devices that cannot install the modern DeepSeek app.</td>
+    </tr>
+    <tr>
         <td><img src="docs/ETOS-LLM-Studio/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
         <td><a href="docs/ETOS-LLM-Studio/README.md">ETOS LLM Studio</a></td>
         <td>ETOS LLM Studio (ELS) is a flagship AI client explicitly tailored for watchOS and iOS. It features a watch-first design, aesthetic UI, seamless sync between devices, and deep system integration. Supports multiple models including DeepSeek, redefining AI interaction on your wrist.</td>
