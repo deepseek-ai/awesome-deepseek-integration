@@ -42,6 +42,11 @@
 
 <table>
     <tr>
+        <td><img src="docs/OpenBot/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
+        <td><a href="docs/OpenBot/README.md">OpenBot</a></td>
+        <td>可自托管的 AI 同事工作空间，每个同事都有自己的电脑和浏览器，可自选模型（内置 DeepSeek），支持 MCP 工具、审批，并可通过 AG-UI 接入其他框架的智能体。</td>
+    </tr>
+    <tr>
         <td><img src="docs/ETOS-LLM-Studio/assets/logo.png" alt="Icon" width="64" height="auto" /></td>
         <td><a href="docs/ETOS-LLM-Studio/README.md">ETOS LLM Studio</a></td>
         <td>ETOS LLM Studio (ELS) 是一款专为 watchOS 与 iOS 深度定制的旗舰级 AI 客户端。它拥有“腕上智核”的独立交互体验、极简的律动美学设计以及全端联动的无缝体验。支持 DeepSeek 等多种模型，重塑你手腕上的 AI 交互维度。</td>
