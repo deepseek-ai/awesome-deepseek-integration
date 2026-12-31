@@ -786,6 +786,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://www.lanyingim.com">蓝莺IM<br/></a> </td>
         <td> <b>AI Chatbot SDK with IM cloud service</b>, <br/> Cross-platform (iOS, Android, Web, PC, Linux) <a href="https://github.com/maxim-top/maxim-bistro">chat SDK</a> and AI Agent platform. <br/> Easily integrates into apps, and supports WeChat and official accounts. <br/> Native DeepSeek support, no API-Key needed.</td>
     </tr>
+    <tr>
+        <td> <img src="https://avatars.githubusercontent.com/u/2630222?s=200&v=4" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/linyize/lyzbot">lyzbot<br/>(QQ, WeCom, WeChat)</a> </td>
+        <td> Low-resource Rust agent harness (single binary) with QQ / WeCom / WeChat channels, a JSONL subprocess tool protocol, and DeepSeek as the default OpenAI-compatible backend. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
