@@ -557,6 +557,11 @@ With these functionalities, the AI assistant can summarize key points within an 
         <td> <a href="https://github.com/songquanpeng/one-api">One API</a> </td>
         <td> One API is a LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.</td>
     </tr>
+    <tr>
+        <td> <img src="https://raw.githubusercontent.com/tribgames/mixdog/main/apps/desktop/build/mixdog.png" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/tribgames/mixdog">Mixdog</a> </td>
+        <td> Open-source (Apache-2.0) desktop &amp; CLI coding agent built on a native Rust harness for multi-model orchestration. Supports DeepSeek API alongside Claude, ChatGPT, Grok, Gemini, OpenRouter, and local models with role-based routing, parallel sub-agents, automatic fallback, and real-time usage tracking.</td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
