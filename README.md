@@ -1148,6 +1148,11 @@ The purpose is to build infrastructure in the field of large models, through the
         <td> <a href="https://docs.aimlapi.com/api-references/text-models-llm?utm_source=awesome-deepseek-integrations&utm_medium=github&utm_campaign=integration"> AI/ML API </a> </td>
         <td> AI/ML API gives users enterprise-grade access to 200+ models with just one API. This includes Deepseek R1 and V3, alongside closed and open-source models. All at 99% uptime and with 24/7 human support.</td>
     </tr>
+    <tr>
+        <td style="font-size: 40px; text-align: center;">⚡</td>
+        <td> <a href="https://veselo.ai/en/models"> Veselo AI </a> </td>
+        <td> Unified OpenAI-compatible (<code>/v1</code>) and Anthropic Messages (<code>/v1/messages</code>) API gateway to 306+ live models including DeepSeek V4.1 Flash / V4 Pro, plus a keyless OAuth 2.1 remote MCP server (<code>https://veselo.ai/mcp</code>) and open multi-language SDKs. </td>
+    </tr>
 </table>
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
